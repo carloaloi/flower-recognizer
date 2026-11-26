@@ -1,0 +1,15 @@
+Qui puoi aggiungere nuove specie di fiori, oltre alle 102 già note.
+
+Crea una sottocartella per ogni specie, con il nome che vuoi vedere nell'app,
+e mettici dentro almeno 10-20 foto (jpg/png):
+
+    mie_specie/
+        Lavanda/
+            foto1.jpg
+            foto2.jpg
+            ...
+        Gelsomino/
+            ...
+
+Poi riaddestra:  python train_flowers.py --extra mie_specie
+(oppure dall'app, con la casella "Includi le specie della cartella mie_specie/").

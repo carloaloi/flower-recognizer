@@ -1,0 +1,720 @@
+{
+ "oxford102_order": [
+  "pink primrose",
+  "hard-leaved pocket orchid",
+  "canterbury bells",
+  "sweet pea",
+  "english marigold",
+  "tiger lily",
+  "moon orchid",
+  "bird of paradise",
+  "monkshood",
+  "globe thistle",
+  "snapdragon",
+  "colt's foot",
+  "king protea",
+  "spear thistle",
+  "yellow iris",
+  "globe-flower",
+  "purple coneflower",
+  "peruvian lily",
+  "balloon flower",
+  "giant white arum lily",
+  "fire lily",
+  "pincushion flower",
+  "fritillary",
+  "red ginger",
+  "grape hyacinth",
+  "corn poppy",
+  "prince of wales feathers",
+  "stemless gentian",
+  "artichoke",
+  "sweet william",
+  "carnation",
+  "garden phlox",
+  "love in the mist",
+  "mexican aster",
+  "alpine sea holly",
+  "ruby-lipped cattleya",
+  "cape flower",
+  "great masterwort",
+  "siam tulip",
+  "lenten rose",
+  "barbeton daisy",
+  "daffodil",
+  "sword lily",
+  "poinsettia",
+  "bolero deep blue",
+  "wallflower",
+  "marigold",
+  "buttercup",
+  "oxeye daisy",
+  "common dandelion",
+  "petunia",
+  "wild pansy",
+  "primula",
+  "sunflower",
+  "pelargonium",
+  "bishop of llandaff",
+  "gaura",
+  "geranium",
+  "orange dahlia",
+  "pink-yellow dahlia",
+  "cautleya spicata",
+  "japanese anemone",
+  "black-eyed susan",
+  "silverbush",
+  "californian poppy",
+  "osteospermum",
+  "spring crocus",
+  "bearded iris",
+  "windflower",
+  "tree poppy",
+  "gazania",
+  "azalea",
+  "water lily",
+  "rose",
+  "thorn apple",
+  "morning glory",
+  "passion flower",
+  "lotus",
+  "toad lily",
+  "anthurium",
+  "frangipani",
+  "clematis",
+  "hibiscus",
+  "columbine",
+  "desert-rose",
+  "tree mallow",
+  "magnolia",
+  "cyclamen",
+  "watercress",
+  "canna lily",
+  "hippeastrum",
+  "bee balm",
+  "ball moss",
+  "foxglove",
+  "bougainvillea",
+  "camellia",
+  "mallow",
+  "mexican petunia",
+  "bromelia",
+  "blanket flower",
+  "trumpet creeper",
+  "blackberry lily"
+ ],
+ "specie": {
+  "pink primrose": {
+   "nome": "Enagra rosa",
+   "scientifico": "Oenothera speciosa",
+   "famiglia": "Onagraceae",
+   "nota": ""
+  },
+  "hard-leaved pocket orchid": {
+   "nome": "Orchidea pantofola",
+   "scientifico": "Paphiopedilum micranthum",
+   "famiglia": "Orchidaceae",
+   "nota": ""
+  },
+  "canterbury bells": {
+   "nome": "Campanula media",
+   "scientifico": "Campanula medium",
+   "famiglia": "Campanulaceae",
+   "nota": ""
+  },
+  "sweet pea": {
+   "nome": "Pisello odoroso",
+   "scientifico": "Lathyrus odoratus",
+   "famiglia": "Fabaceae",
+   "nota": "Semi tossici se ingeriti."
+  },
+  "english marigold": {
+   "nome": "Calendula",
+   "scientifico": "Calendula officinalis",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "tiger lily": {
+   "nome": "Giglio tigrato",
+   "scientifico": "Lilium lancifolium",
+   "famiglia": "Liliaceae",
+   "nota": "Molto tossico per i gatti."
+  },
+  "moon orchid": {
+   "nome": "Orchidea falena",
+   "scientifico": "Phalaenopsis amabilis",
+   "famiglia": "Orchidaceae",
+   "nota": ""
+  },
+  "bird of paradise": {
+   "nome": "Sterlizia",
+   "scientifico": "Strelitzia reginae",
+   "famiglia": "Strelitziaceae",
+   "nota": ""
+  },
+  "monkshood": {
+   "nome": "Aconito",
+   "scientifico": "Aconitum napellus",
+   "famiglia": "Ranunculaceae",
+   "nota": "Pianta molto velenosa: non toccare a mani nude."
+  },
+  "globe thistle": {
+   "nome": "Cardo pallottola",
+   "scientifico": "Echinops ritro",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "snapdragon": {
+   "nome": "Bocca di leone",
+   "scientifico": "Antirrhinum majus",
+   "famiglia": "Plantaginaceae",
+   "nota": ""
+  },
+  "colt's foot": {
+   "nome": "Farfaro",
+   "scientifico": "Tussilago farfara",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "king protea": {
+   "nome": "Protea regina",
+   "scientifico": "Protea cynaroides",
+   "famiglia": "Proteaceae",
+   "nota": ""
+  },
+  "spear thistle": {
+   "nome": "Cardo asinino",
+   "scientifico": "Cirsium vulgare",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "yellow iris": {
+   "nome": "Iris giallo",
+   "scientifico": "Iris pseudacorus",
+   "famiglia": "Iridaceae",
+   "nota": "Tossico se ingerito."
+  },
+  "globe-flower": {
+   "nome": "Botton d'oro",
+   "scientifico": "Trollius europaeus",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "purple coneflower": {
+   "nome": "Echinacea",
+   "scientifico": "Echinacea purpurea",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "peruvian lily": {
+   "nome": "Alstroemeria",
+   "scientifico": "Alstroemeria aurea",
+   "famiglia": "Alstroemeriaceae",
+   "nota": ""
+  },
+  "balloon flower": {
+   "nome": "Platicodon",
+   "scientifico": "Platycodon grandiflorus",
+   "famiglia": "Campanulaceae",
+   "nota": ""
+  },
+  "giant white arum lily": {
+   "nome": "Calla",
+   "scientifico": "Zantedeschia aethiopica",
+   "famiglia": "Araceae",
+   "nota": "Tossica se ingerita."
+  },
+  "fire lily": {
+   "nome": "Gloriosa",
+   "scientifico": "Gloriosa superba",
+   "famiglia": "Colchicaceae",
+   "nota": "Pianta molto velenosa."
+  },
+  "pincushion flower": {
+   "nome": "Scabiosa",
+   "scientifico": "Scabiosa atropurpurea",
+   "famiglia": "Caprifoliaceae",
+   "nota": ""
+  },
+  "fritillary": {
+   "nome": "Fritillaria",
+   "scientifico": "Fritillaria meleagris",
+   "famiglia": "Liliaceae",
+   "nota": ""
+  },
+  "red ginger": {
+   "nome": "Zenzero rosso",
+   "scientifico": "Alpinia purpurata",
+   "famiglia": "Zingiberaceae",
+   "nota": ""
+  },
+  "grape hyacinth": {
+   "nome": "Muscari",
+   "scientifico": "Muscari armeniacum",
+   "famiglia": "Asparagaceae",
+   "nota": ""
+  },
+  "corn poppy": {
+   "nome": "Papavero comune",
+   "scientifico": "Papaver rhoeas",
+   "famiglia": "Papaveraceae",
+   "nota": ""
+  },
+  "prince of wales feathers": {
+   "nome": "Amaranto",
+   "scientifico": "Amaranthus hypochondriacus",
+   "famiglia": "Amaranthaceae",
+   "nota": ""
+  },
+  "stemless gentian": {
+   "nome": "Genziana di Koch",
+   "scientifico": "Gentiana acaulis",
+   "famiglia": "Gentianaceae",
+   "nota": ""
+  },
+  "artichoke": {
+   "nome": "Carciofo",
+   "scientifico": "Cynara cardunculus var. scolymus",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "sweet william": {
+   "nome": "Garofano dei poeti",
+   "scientifico": "Dianthus barbatus",
+   "famiglia": "Caryophyllaceae",
+   "nota": ""
+  },
+  "carnation": {
+   "nome": "Garofano",
+   "scientifico": "Dianthus caryophyllus",
+   "famiglia": "Caryophyllaceae",
+   "nota": ""
+  },
+  "garden phlox": {
+   "nome": "Flox",
+   "scientifico": "Phlox paniculata",
+   "famiglia": "Polemoniaceae",
+   "nota": ""
+  },
+  "love in the mist": {
+   "nome": "Damigella",
+   "scientifico": "Nigella damascena",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "mexican aster": {
+   "nome": "Cosmea",
+   "scientifico": "Cosmos bipinnatus",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "alpine sea holly": {
+   "nome": "Regina delle Alpi",
+   "scientifico": "Eryngium alpinum",
+   "famiglia": "Apiaceae",
+   "nota": "Specie protetta in Italia."
+  },
+  "ruby-lipped cattleya": {
+   "nome": "Cattleya",
+   "scientifico": "Cattleya spp.",
+   "famiglia": "Orchidaceae",
+   "nota": ""
+  },
+  "cape flower": {
+   "nome": "Nerine",
+   "scientifico": "Nerine spp.",
+   "famiglia": "Amaryllidaceae",
+   "nota": ""
+  },
+  "great masterwort": {
+   "nome": "Astranzia maggiore",
+   "scientifico": "Astrantia major",
+   "famiglia": "Apiaceae",
+   "nota": ""
+  },
+  "siam tulip": {
+   "nome": "Tulipano del Siam",
+   "scientifico": "Curcuma alismatifolia",
+   "famiglia": "Zingiberaceae",
+   "nota": ""
+  },
+  "lenten rose": {
+   "nome": "Elleboro",
+   "scientifico": "Helleborus orientalis",
+   "famiglia": "Ranunculaceae",
+   "nota": "Tossico se ingerito."
+  },
+  "barbeton daisy": {
+   "nome": "Gerbera",
+   "scientifico": "Gerbera jamesonii",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "daffodil": {
+   "nome": "Narciso",
+   "scientifico": "Narcissus pseudonarcissus",
+   "famiglia": "Amaryllidaceae",
+   "nota": "Bulbo tossico se ingerito."
+  },
+  "sword lily": {
+   "nome": "Gladiolo",
+   "scientifico": "Gladiolus spp.",
+   "famiglia": "Iridaceae",
+   "nota": ""
+  },
+  "poinsettia": {
+   "nome": "Stella di Natale",
+   "scientifico": "Euphorbia pulcherrima",
+   "famiglia": "Euphorbiaceae",
+   "nota": "Il lattice è irritante."
+  },
+  "bolero deep blue": {
+   "nome": "Lisianthus",
+   "scientifico": "Eustoma grandiflorum",
+   "famiglia": "Gentianaceae",
+   "nota": ""
+  },
+  "wallflower": {
+   "nome": "Violacciocca gialla",
+   "scientifico": "Erysimum cheiri",
+   "famiglia": "Brassicaceae",
+   "nota": ""
+  },
+  "marigold": {
+   "nome": "Tagete",
+   "scientifico": "Tagetes erecta",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "buttercup": {
+   "nome": "Ranuncolo",
+   "scientifico": "Ranunculus acris",
+   "famiglia": "Ranunculaceae",
+   "nota": "Tossico se ingerito."
+  },
+  "oxeye daisy": {
+   "nome": "Margherita",
+   "scientifico": "Leucanthemum vulgare",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "common dandelion": {
+   "nome": "Tarassaco",
+   "scientifico": "Taraxacum officinale",
+   "famiglia": "Asteraceae",
+   "nota": "Commestibile (foglie e fiori)."
+  },
+  "petunia": {
+   "nome": "Petunia",
+   "scientifico": "Petunia × hybrida",
+   "famiglia": "Solanaceae",
+   "nota": ""
+  },
+  "wild pansy": {
+   "nome": "Viola del pensiero selvatica",
+   "scientifico": "Viola tricolor",
+   "famiglia": "Violaceae",
+   "nota": ""
+  },
+  "primula": {
+   "nome": "Primula",
+   "scientifico": "Primula vulgaris",
+   "famiglia": "Primulaceae",
+   "nota": ""
+  },
+  "sunflower": {
+   "nome": "Girasole",
+   "scientifico": "Helianthus annuus",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "pelargonium": {
+   "nome": "Pelargonio",
+   "scientifico": "Pelargonium spp.",
+   "famiglia": "Geraniaceae",
+   "nota": ""
+  },
+  "bishop of llandaff": {
+   "nome": "Dalia 'Bishop of Llandaff'",
+   "scientifico": "Dahlia 'Bishop of Llandaff'",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "gaura": {
+   "nome": "Gaura",
+   "scientifico": "Oenothera lindheimeri",
+   "famiglia": "Onagraceae",
+   "nota": ""
+  },
+  "geranium": {
+   "nome": "Geranio",
+   "scientifico": "Geranium spp.",
+   "famiglia": "Geraniaceae",
+   "nota": ""
+  },
+  "orange dahlia": {
+   "nome": "Dalia arancione",
+   "scientifico": "Dahlia spp.",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "pink-yellow dahlia": {
+   "nome": "Dalia rosa-gialla",
+   "scientifico": "Dahlia spp.",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "cautleya spicata": {
+   "nome": "Cautleya",
+   "scientifico": "Cautleya spicata",
+   "famiglia": "Zingiberaceae",
+   "nota": ""
+  },
+  "japanese anemone": {
+   "nome": "Anemone giapponese",
+   "scientifico": "Anemone hupehensis",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "black-eyed susan": {
+   "nome": "Rudbeckia",
+   "scientifico": "Rudbeckia hirta",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "silverbush": {
+   "nome": "Convolvolo argentato",
+   "scientifico": "Convolvulus cneorum",
+   "famiglia": "Convolvulaceae",
+   "nota": ""
+  },
+  "californian poppy": {
+   "nome": "Escolzia",
+   "scientifico": "Eschscholzia californica",
+   "famiglia": "Papaveraceae",
+   "nota": ""
+  },
+  "osteospermum": {
+   "nome": "Osteospermum",
+   "scientifico": "Osteospermum ecklonis",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "spring crocus": {
+   "nome": "Croco primaverile",
+   "scientifico": "Crocus vernus",
+   "famiglia": "Iridaceae",
+   "nota": ""
+  },
+  "bearded iris": {
+   "nome": "Iris germanica",
+   "scientifico": "Iris germanica",
+   "famiglia": "Iridaceae",
+   "nota": "Rizoma tossico se ingerito."
+  },
+  "windflower": {
+   "nome": "Anemone",
+   "scientifico": "Anemone spp.",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "tree poppy": {
+   "nome": "Papavero arboreo",
+   "scientifico": "Romneya coulteri",
+   "famiglia": "Papaveraceae",
+   "nota": ""
+  },
+  "gazania": {
+   "nome": "Gazania",
+   "scientifico": "Gazania rigens",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "azalea": {
+   "nome": "Azalea",
+   "scientifico": "Rhododendron spp.",
+   "famiglia": "Ericaceae",
+   "nota": "Tossica se ingerita."
+  },
+  "water lily": {
+   "nome": "Ninfea",
+   "scientifico": "Nymphaea spp.",
+   "famiglia": "Nymphaeaceae",
+   "nota": ""
+  },
+  "rose": {
+   "nome": "Rosa",
+   "scientifico": "Rosa spp.",
+   "famiglia": "Rosaceae",
+   "nota": ""
+  },
+  "thorn apple": {
+   "nome": "Stramonio",
+   "scientifico": "Datura stramonium",
+   "famiglia": "Solanaceae",
+   "nota": "Pianta molto velenosa."
+  },
+  "morning glory": {
+   "nome": "Ipomea",
+   "scientifico": "Ipomoea purpurea",
+   "famiglia": "Convolvulaceae",
+   "nota": "Semi tossici."
+  },
+  "passion flower": {
+   "nome": "Passiflora",
+   "scientifico": "Passiflora caerulea",
+   "famiglia": "Passifloraceae",
+   "nota": ""
+  },
+  "lotus": {
+   "nome": "Fior di loto",
+   "scientifico": "Nelumbo nucifera",
+   "famiglia": "Nelumbonaceae",
+   "nota": ""
+  },
+  "toad lily": {
+   "nome": "Giglio rospo",
+   "scientifico": "Tricyrtis hirta",
+   "famiglia": "Liliaceae",
+   "nota": ""
+  },
+  "anthurium": {
+   "nome": "Anturio",
+   "scientifico": "Anthurium andraeanum",
+   "famiglia": "Araceae",
+   "nota": "Irritante se ingerito."
+  },
+  "frangipani": {
+   "nome": "Frangipane",
+   "scientifico": "Plumeria rubra",
+   "famiglia": "Apocynaceae",
+   "nota": ""
+  },
+  "clematis": {
+   "nome": "Clematide",
+   "scientifico": "Clematis spp.",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "hibiscus": {
+   "nome": "Ibisco",
+   "scientifico": "Hibiscus rosa-sinensis",
+   "famiglia": "Malvaceae",
+   "nota": ""
+  },
+  "columbine": {
+   "nome": "Aquilegia",
+   "scientifico": "Aquilegia vulgaris",
+   "famiglia": "Ranunculaceae",
+   "nota": ""
+  },
+  "desert-rose": {
+   "nome": "Rosa del deserto",
+   "scientifico": "Adenium obesum",
+   "famiglia": "Apocynaceae",
+   "nota": "Linfa tossica."
+  },
+  "tree mallow": {
+   "nome": "Malvone",
+   "scientifico": "Malva arborea",
+   "famiglia": "Malvaceae",
+   "nota": ""
+  },
+  "magnolia": {
+   "nome": "Magnolia",
+   "scientifico": "Magnolia spp.",
+   "famiglia": "Magnoliaceae",
+   "nota": ""
+  },
+  "cyclamen": {
+   "nome": "Ciclamino",
+   "scientifico": "Cyclamen persicum",
+   "famiglia": "Primulaceae",
+   "nota": "Tubero tossico se ingerito."
+  },
+  "watercress": {
+   "nome": "Crescione",
+   "scientifico": "Nasturtium officinale",
+   "famiglia": "Brassicaceae",
+   "nota": "Commestibile."
+  },
+  "canna lily": {
+   "nome": "Canna",
+   "scientifico": "Canna indica",
+   "famiglia": "Cannaceae",
+   "nota": ""
+  },
+  "hippeastrum": {
+   "nome": "Amarillide",
+   "scientifico": "Hippeastrum spp.",
+   "famiglia": "Amaryllidaceae",
+   "nota": "Bulbo tossico se ingerito."
+  },
+  "bee balm": {
+   "nome": "Monarda",
+   "scientifico": "Monarda didyma",
+   "famiglia": "Lamiaceae",
+   "nota": ""
+  },
+  "ball moss": {
+   "nome": "Tillandsia",
+   "scientifico": "Tillandsia recurvata",
+   "famiglia": "Bromeliaceae",
+   "nota": ""
+  },
+  "foxglove": {
+   "nome": "Digitale",
+   "scientifico": "Digitalis purpurea",
+   "famiglia": "Plantaginaceae",
+   "nota": "Pianta molto velenosa."
+  },
+  "bougainvillea": {
+   "nome": "Bouganvillea",
+   "scientifico": "Bougainvillea spectabilis",
+   "famiglia": "Nyctaginaceae",
+   "nota": ""
+  },
+  "camellia": {
+   "nome": "Camelia",
+   "scientifico": "Camellia japonica",
+   "famiglia": "Theaceae",
+   "nota": ""
+  },
+  "mallow": {
+   "nome": "Malva",
+   "scientifico": "Malva sylvestris",
+   "famiglia": "Malvaceae",
+   "nota": ""
+  },
+  "mexican petunia": {
+   "nome": "Ruellia",
+   "scientifico": "Ruellia simplex",
+   "famiglia": "Acanthaceae",
+   "nota": ""
+  },
+  "bromelia": {
+   "nome": "Bromelia",
+   "scientifico": "Bromeliaceae",
+   "famiglia": "Bromeliaceae",
+   "nota": ""
+  },
+  "blanket flower": {
+   "nome": "Gaillardia",
+   "scientifico": "Gaillardia × grandiflora",
+   "famiglia": "Asteraceae",
+   "nota": ""
+  },
+  "trumpet creeper": {
+   "nome": "Bignonia",
+   "scientifico": "Campsis radicans",
+   "famiglia": "Bignoniaceae",
+   "nota": ""
+  },
+  "blackberry lily": {
+   "nome": "Giglio leopardo",
+   "scientifico": "Iris domestica",
+   "famiglia": "Iridaceae",
+   "nota": ""
+  }
+ }
+}
